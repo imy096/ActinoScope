@@ -1,6 +1,6 @@
 # ActinoScope — dependencies, licenses and redistribution guidance
 
-**Status:** Distribution-readiness checklist for an unpublished private Beta 1 candidate.
+**Status:** Distribution-readiness checklist for an unpublished private Beta 1 candidate. The proposed non-commercial research license is a draft and is not yet effective.
 
 ## Software distribution is not the same as installation
 
@@ -24,21 +24,35 @@ These scientific resources are typically installed separately by users or provis
 
 **This is an audit checklist, not a declaration that any specific component or its data may be redistributed.** Check actual license files/version-specific conditions from the corresponding upstream publishers. Do not assume research-use availability automatically permits bundling, repackaging or commercial distribution.
 
-## ActinoScope licensing
+## Proposed ActinoScope licensing model
 
-The developer identifies **Imene Maallem** as author and FLORET Center as a **research affiliation**, not necessarily owner. The developer selected **free non-commercial research and education use with private development source**. The proposed proprietary terms are now documented in [ActinoScope Research Use License](../ACTINOSCOPE_RESEARCH_USE_LICENSE.md). They are **not** an open-source license. Those terms apply only to software packages officially distributed under them. The existing private candidate ZIP has not been verified to include this license and is **not** thereby approved for public release. Do not describe the software as open source. Public documentation does not imply permission to redistribute the proprietary or unpublished Python implementation.
+The developer's selected direction is **source-available software for non-commercial research and education, with prior written permission required for every commercial use**.
 
-If distributing only a binary installation kit, remember that Python wheels can contain readable source; a private GitHub repository alone is not a source-code protection mechanism.
+The proposed policy is documented in [ActinoScope Non-Commercial Research and Education License](../ACTINOSCOPE_RESEARCH_USE_LICENSE.md). Its version 1.1 text is a **draft for review, not an operative license**.
+
+The intended non-commercial permission covers eligible individual researchers, academic and educational institutions, public research bodies, and non-profit organizations when their use is solely for internal research, teaching, education, or evaluation and is not performed for or primarily intended to benefit a commercial entity.
+
+**Commercial permission is required before use begins** by pharmaceutical, biotechnology, contract-research, consulting, and other for-profit organizations. This includes internal research, feasibility studies, trials, evaluation, sponsored or commissioned work, product or service development, commercial integration, paid services, and redistribution. A no-fee trial is not automatically non-commercial.
+
+The owner intends to operate an official hosted service for free non-commercial scientific research. The service is not yet available. A third party may not operate a public hosted service or commercial service based on ActinoScope without separate written permission. Commercial entities require prior written permission to use the hosted service, even if access is offered without charge.
+
+This model is **not OSI-approved open source** because it restricts commercial use. Use “source-available for non-commercial research and education”, not “open source”, unless the licensing decision changes to an OSI-approved license.
+
+The current default-branch license remains applicable until a final approved license is merged and included in a designated release. Do not treat the draft or a public GitHub repository as authorization to use, redistribute, host, or commercialize an unreleased package.
+
+The developer identifies **Imene Maallem** as author and FLORET Center as a **research affiliation**, not necessarily owner. Confirm all contributor, employment, institutional, and third-party rights before publication or distribution.
 
 ## Release audit
 
 Before release:
 
 1. Establish author/ownership details and any applicable contractual restrictions.
-2. Choose the software license and specify what artifacts it covers.
-3. Capture a complete Software Bill of Materials (SBOM) and licenses for the **exact** shipped versions.
-4. Verify external tool/database licenses and make clear whether users must obtain them independently.
-5. Verify checksum and malware/security inspection of final package.
-6. Verify accurate public instructions, limitations and support policy.
+2. Obtain confirmation that all contributors have granted the necessary rights.
+3. Approve a final license and specify exactly which source and binary artifacts it covers.
+4. Capture a complete Software Bill of Materials (SBOM) and licenses for the **exact** shipped versions.
+5. Verify external tool/database licenses and make clear whether users must obtain them independently.
+6. Verify checksum and malware/security inspection of final package.
+7. Verify accurate public instructions, limitations and support policy.
+8. If offering an online service, publish separate privacy, data-retention, security, acceptable-use, and service-availability terms.
 
-See [Release readiness](RELEASE_READINESS.md) and [Windows installation](INSTALL_WINDOWS.md).
+See [Release readiness](RELEASE_READINESS.md) and [Windows installation](INSTALL_WINDOWS.md). Obtain qualified legal review of the final license and ownership position before public source or binary distribution.
