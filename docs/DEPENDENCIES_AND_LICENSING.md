@@ -34,7 +34,7 @@ The intended non-commercial permission covers eligible individual researchers, a
 
 **Commercial permission is required before use begins** by pharmaceutical, biotechnology, contract-research, consulting, and other for-profit organizations. This includes internal research, feasibility studies, trials, evaluation, sponsored or commissioned work, product or service development, commercial integration, paid services, and redistribution. A no-fee trial is not automatically non-commercial.
 
-The owner intends to operate an official hosted service for free non-commercial scientific research. The service is not yet available. A third party may not operate a public hosted service or commercial service based on ActinoScope without separate written permission. Commercial entities require prior written permission to use the hosted service, even if access is offered without charge.
+ActinoScope is intended as downloadable, locally installed Windows desktop software. Its graphical interface runs locally and its scientific workflows depend on separately configured local/WSL tools and databases. **No hosted online analysis service is part of the current project scope.** Any future change to that scope would require a separate owner decision, licensing review and service-specific terms.
 
 This model is **not OSI-approved open source** because it restricts commercial use. Use “source-available for non-commercial research and education”, not “open source”, unless the licensing decision changes to an OSI-approved license.
 
@@ -53,6 +53,6 @@ Before release:
 5. Verify external tool/database licenses and make clear whether users must obtain them independently.
 6. Verify checksum and malware/security inspection of final package.
 7. Verify accurate public instructions, limitations and support policy.
-8. If offering an online service, publish separate privacy, data-retention, security, acceptable-use, and service-availability terms.
+8. Confirm that the final installer, documentation and release notes accurately describe a local Windows desktop application and do not imply that scientific tools or databases are bundled when they are not.
 
 See [Release readiness](RELEASE_READINESS.md) and [Windows installation](INSTALL_WINDOWS.md). Obtain qualified legal review of the final license and ownership position before public source or binary distribution.
