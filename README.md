@@ -6,7 +6,7 @@
 
 ActinoScope is a **local-first research workspace** for organizing bacterial genome analyses, validating sequence inputs, exploring biosynthetic gene cluster (BGC) and enzyme-related evidence, and reviewing reproducible computational outputs. Its Windows launcher starts a local Python/Streamlit interface; scientific analyses depend on separately configured command-line tools, reference databases, and suitable hardware.
 
-> **Status — Beta 1 private test candidate, version `0.6.0.dev23`. No public installer or general-availability release has been published.** This public repository hosts documentation and release information; development source is kept in a separate private repository.
+> **Status — Beta 1 private test candidate, version `0.6.0.dev23`. No public installer or general-availability release has been published.** This public repository currently hosts documentation and release information. The owner intends to prepare a public source-available research distribution after intellectual-property, dependency, security, and release-readiness reviews. The development source remains private during that review.
 
 ## Current evidence
 
@@ -47,4 +47,14 @@ The developer is **Imene Maallem**. The stated research affiliation is **FLORET 
 
 Genome annotations, predicted BGCs, enzyme assignments, and natural-product hypotheses are **computational outputs**, not demonstrated biochemical activities or experimentally confirmed compounds. Researchers must report the input assembly, software versions, tool options, reference databases, and evidence limitations. ActinoScope is **not for clinical or diagnostic use**.
 
-**License approach:** The developer has selected a proprietary, free-for-non-commercial-research licensing policy. See the [ActinoScope Research Use License](ACTINOSCOPE_RESEARCH_USE_LICENSE.md). These terms apply only to software packages explicitly distributed under that license. The existing Beta 1 private-test archive has not yet been verified to include the license, and no public installer is published. The development source repository remains private; distribution of Python wheels can nevertheless expose readable Python source.
+## Proposed licensing direction — draft for review
+
+The developer has selected a **source-available, free-for-non-commercial-research and education model**. Commercial use requires **prior written permission**, including internal research or evaluation by pharmaceutical, biotechnology, contract-research, and other for-profit organizations. The same permission requirement applies to commercial integration, paid services, and commercial redistribution.
+
+The proposed policy is documented in [ActinoScope Non-Commercial Research and Education License](ACTINOSCOPE_RESEARCH_USE_LICENSE.md). **Version 1.1 is a draft and is not yet effective.** It must undergo ownership, contributor-rights, third-party dependency, and legal review before adoption. The current published license terms remain the terms on the default branch until an approved change is merged and attached to a designated release.
+
+This is **not an OSI-approved open-source license**. Do not describe ActinoScope as “open source” while commercial use is restricted. The intended description is “source-available software for non-commercial research and education”.
+
+ActinoScope is intended as a downloadable, locally installed Windows desktop research application. Its graphical interface runs locally; scientific analysis uses the user's configured local/WSL command-line tools and reference databases. **No hosted online analysis service is part of the current project scope.**
+
+A public source-code release is planned only after source ownership, contributor permissions, third-party licenses, secrets, security, and scientific release-readiness have been reviewed. Public visibility of code does not grant unrestricted redistribution or commercial rights.

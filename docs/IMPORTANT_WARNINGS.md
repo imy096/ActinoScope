@@ -39,7 +39,9 @@
 - Windows ZIP dependencies are **not** the same as the Linux scientific stack. WSL Ubuntu, Bakta, antiSMASH, GECCO and their databases must be configured separately according to the chosen workflow.
 - External scientific software and reference data have independent licenses, citation requirements and redistribution constraints. Not all tools/databases can be bundled or redistributed by ActinoScope.
 - The ActinoScope developer is **Imene Maallem**; FLORET Center for Advanced Genomics and Bioinformatics Research, Nigeria is the stated **research affiliation**. Affiliation alone does not establish ownership or endorsement.
-- An ActinoScope distribution license has **not** yet been published. Do not assume public availability of documentation grants permission to redistribute the software, copy the source or commercialize it.
+- The proposed ActinoScope Non-Commercial Research and Education License v1.1 is a **draft for review and is not yet effective**. The intended policy allows eligible non-commercial research and education use, while requiring prior written permission for all commercial use, including internal R&D or evaluation by for-profit organizations. See [the draft license](../ACTINOSCOPE_RESEARCH_USE_LICENSE.md).
+- ActinoScope is intended as downloadable, locally installed Windows desktop software. No hosted online analysis service is part of the current project scope. The local Streamlit interface must not be exposed through public networking or tunnelling.
+- Public source-code publication is planned only after ownership, contributor permissions, third-party licenses, security, and release-readiness reviews. A public repository does not by itself authorize commercial use or redistribution.
 
 ## Reporting research with ActinoScope
 
