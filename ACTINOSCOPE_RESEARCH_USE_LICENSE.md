@@ -25,7 +25,7 @@ The developer's stated research affiliation is FLORET Center for Advanced Genomi
 - Use by a commercial entity, including its employees, contractors, affiliates, subsidiaries, or agents, for internal research, feasibility studies, evaluation, product or service development, discovery programs, quality processes, or other business activities.
 - Use performed under a commercial contract, sponsored research agreement, commissioned project, or other arrangement intended to benefit a commercial entity.
 - Incorporation of ActinoScope or its components into a commercial product, pipeline, service, workflow, or deliverable.
-- Offering paid analysis, consulting, hosted access, support, or other services using ActinoScope.
+- Offering paid analysis, consulting, support, or other commercial services using ActinoScope.
 - Selling, licensing, sublicensing, or commercially redistributing ActinoScope or a modified version.
 
 **Commercial use requires prior written permission**, even if the software is used only internally, no fee is charged for that particular use, no software is redistributed, or no commercial product has yet been released. A free trial or evaluation by a commercial entity is also commercial use unless the copyright holder grants a written evaluation authorization.
@@ -46,24 +46,24 @@ The recipient must retain all copyright, authorship, attribution, license, and s
 
 Any commercial use, including internal research or evaluation by a commercial entity, requires **prior, explicit written permission from the copyright holder**.
 
-Permission must be obtained before the commercial activity begins. Silence, access to a public repository, downloading the source, using the official website, or paying for unrelated services does not constitute commercial authorization.
+Permission must be obtained before the commercial activity begins. Silence, access to a public repository, downloading the source, or using the official project page does not constitute commercial authorization.
 
-A separate written commercial license may define the authorized organization, users, purposes, products, territories, duration, fees, support, redistribution, hosting, and other conditions. Only the rights expressly granted in that agreement are authorized.
+A separate written commercial license may define the authorized organization, users, purposes, products, territories, duration, fees, support, redistribution, and other conditions. Only the rights expressly granted in that agreement are authorized.
 
 Requests for commercial permission should be made through the official ActinoScope project contact channels. No commercial permission is granted by this draft.
 
-## 5. Redistribution and hosted services
+## 5. Desktop distribution and redistribution
+
+ActinoScope is intended to be downloaded, installed and run locally as a Windows desktop research application. **No hosted online analysis service is part of the current project scope.** This license grants no right to offer ActinoScope as a hosted/SaaS service or to operate a third-party public service based on it.
 
 Unless the copyright holder grants separate written permission, recipients may not:
 
-- Sell, rent, sublicense, publish, publicly redistribute, mirror, or transfer ActinoScope source code, binaries, or modified versions.
-- Distribute modified copies under the ActinoScope name or imply that a modified version is an official release.
-- Operate a third-party public hosted service, SaaS offering, or commercial service based on ActinoScope.
+- Sell, rent, sublicense, mirror, or transfer ActinoScope source code, binaries, or modified versions outside the official distribution channels.
+- Publish or redistribute modified copies under the ActinoScope name or imply that a modified version is an official release.
+- Bundle, repackage or redistribute third-party software, databases or other materials without satisfying their separate licenses and permissions.
 - Remove or alter copyright, attribution, licensing, release-status, or scientific-limitation notices.
 
-The copyright holder may operate, or authorize an operator to operate, an official hosted ActinoScope service for free non-commercial scientific research and education. Access to such a service may be subject to separate terms covering accounts, privacy, data retention, security, availability, and acceptable use. Access by a commercial entity or use for a commercial purpose still requires prior written commercial permission.
-
-A public repository may permit users to view and obtain source code under this license, but public visibility does not grant unrestricted redistribution or commercial rights. Users may link to the official repository rather than republishing copies.
+The official public repository and release page may provide access to designated source and downloadable desktop releases under the terms expressly attached to each approved release. Public visibility does not grant unrestricted redistribution or commercial rights. Users may link to the official repository rather than republishing copies.
 
 ## 6. Attribution and scientific reporting
 
