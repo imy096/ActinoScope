@@ -55,6 +55,6 @@ The proposed policy is documented in [ActinoScope Non-Commercial Research and Ed
 
 This is **not an OSI-approved open-source license**. Do not describe ActinoScope as “open source” while commercial use is restricted. The intended description is “source-available software for non-commercial research and education”.
 
-The owner intends to operate an official online research service for non-commercial scientific use. The service is not yet available. Third-party public hosting and all commercial use require separate written authorization. Access to any future hosted service will also be governed by its privacy, data-retention, security, and acceptable-use terms.
+ActinoScope is intended as a downloadable, locally installed Windows desktop research application. Its graphical interface runs locally; scientific analysis uses the user's configured local/WSL command-line tools and reference databases. **No hosted online analysis service is part of the current project scope.**
 
 A public source-code release is planned only after source ownership, contributor permissions, third-party licenses, secrets, security, and scientific release-readiness have been reviewed. Public visibility of code does not grant unrestricted redistribution or commercial rights.
