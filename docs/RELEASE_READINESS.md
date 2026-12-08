@@ -11,7 +11,7 @@ This record distinguishes automated software/packaging checks from scientific, p
 
 - Public documentation/distribution repository: [imy096/ActinoScope](https://github.com/imy096/ActinoScope).
 - Development source repository: private development repository ActinoScope-Source.
-- The Windows Internal RC2 changes were integrated by merging PR #7 into the private finalization branch only: [PR #7](https://github.com/imy096/ActinoScope-Source/pull/7).
+- The Windows Internal RC2 changes were integrated by merging PR #7 into the private finalization branch only: private PR #7.
 - The separate author-review integration PR #5 remains a draft and unmerged. It is not a public software release or manuscript acceptance.
 - The public repository contains documentation and release information; the current source remains private.
 
