@@ -1,18 +1,35 @@
-# ActinoScope Beta 1 — quick start
+# ActinoScope — quick start
 
-**Current status:** Private Beta 1 test candidate. Not a public general-availability release.
+**Status:** Beta 1, version 0.6.0.dev23. The current Windows RC2 is an internal candidate. There is no approved public installer yet.
 
-1. Install the **complete** private test kit following [Windows installation instructions](INSTALL_WINDOWS.md), then open the installed `ActinoScope.exe`.
-2. Start the local analysis interface; keep the browser connection local.
-3. Create or choose a project, then supply a bacterial genome FASTA assembly (`.fna`, `.fa`, or `.fasta`, as supported by the selected input path).
-4. Record the organism, strain, assembly accession/version, origin and metadata. Prefer assemblies with known provenance and appropriate permission for your research.
-5. Validate the genome input. A small **QC-only** example and dry-run planning were successfully tested on the development machine; they do not establish full scientific pipeline acceptance.
-6. Before selecting annotation or BGC analysis, ensure WSL Ubuntu, Bakta, antiSMASH, relevant databases and any other chosen tools are installed and correctly configured. Check actual available RAM and disk space.
-7. Review the run status, generated files and manifests; retain software versions, parameters, database versions and checksums with each analysis.
-8. Treat BGCs, enzymes and compound associations as **computational hypotheses**, not biochemical confirmation.
+## Before you begin
 
-## Not yet validated
+Read the [full researcher user guide](HOW_USERS_CAN_USE_ACTINOSCOPE.md), [Windows requirements](INSTALL_WINDOWS.md) and [scientific limitations](IMPORTANT_WARNINGS.md).
 
-A complete **new bacterial genome → Bakta annotation → antiSMASH output → downstream ActinoScope review** execution has not been fully accepted on suitable hardware, and independent clean-PC installation remains pending. Optional discovery and comparison modules have different prerequisites and verification states.
+Do not use an old draft/pre-release archive as though it were the current RC2. The private internal candidate is not a public download. The GitHub-generated “Source code (zip)” is not a Windows installer.
 
-For a complete evidence summary and restrictions, read [scientific scope](SCIENTIFIC_SCOPE.md) and [release readiness](RELEASE_READINESS.md).
+## First project workflow
+
+When an approved installer is published:
+
+1. Download the explicitly named Windows installation archive from the official [Releases page](https://github.com/imy096/ActinoScope/releases).
+2. Verify the SHA-256 checksum for that exact archive and follow the instructions included with that release.
+3. Start ActinoScope from its installed launcher. The graphical interface opens in a browser but is intended to remain local to your computer.
+4. Open **Start Analysis** and choose **Start a New Analysis**.
+5. Create a project name and strain identifier. Confirm the local project workspace shown in the form.
+6. Choose **Raw genome** for a FASTA input that will be annotated with Bakta, or **Prepared** for a matching genome FASTA, GFF3 and protein FASTA set.
+7. Select only the modules whose executables, reference databases and configuration have been checked.
+8. Review all settings and explicitly submit the run. Uploading files or selecting modules alone does not start an analysis.
+9. Monitor the job, inspect the run manifest and logs, and review the outputs actually generated.
+10. Preserve the assembly accession/version, tool and database versions, parameters, warnings and output checksums.
+
+## Important
+
+- The guided form handles one strain. Multi-strain comparisons use the advanced YAML project workflow.
+- A dry run is a plan, not an executed scientific analysis.
+- A QC-only run is not a complete annotation/BGC workflow.
+- BGC, enzyme and natural-product outputs are computational evidence, not experimental confirmation.
+- Real WSL/database and complete new-genome scientific acceptance remain outstanding for the current candidate.
+- Keep the local UI bound to 127.0.0.1. Do not expose it to a public network.
+
+See the [full user guide](HOW_USERS_CAN_USE_ACTINOSCOPE.md) for the module map, prepared/raw inputs, outputs, specialist tools, troubleshooting and evidence interpretation.
