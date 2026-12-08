@@ -12,7 +12,7 @@ The public ActinoScope repository hosts documentation and release information. T
 
 ## Current automated evidence
 
-The latest portable regression workflow [48187214574](https://github.com/imy096/ActinoScope-Source/actions/runs/48187214574) completed successfully:
+The latest portable regression workflow private CI run 48187214574 completed successfully:
 
 | Job | Result |
 | --- | --- |
