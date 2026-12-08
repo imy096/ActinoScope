@@ -1,55 +1,75 @@
-# Important warnings, limitations and responsible research use
+# ActinoScope — important warnings, limitations and responsible research use
 
-**Release state:** ActinoScope Beta 1 `0.6.0.dev23` is a **private test candidate**. Public documentation is available, but a public installer has **not** been released. Read this page before testing or interpreting any computational output.
+**Status:** Beta 1, version 0.6.0.dev23. The current Windows RC2 is an internal candidate, not an approved public installer. Read this page before interpreting results or attempting to obtain the software.
 
-## Scientific interpretation — not experimental confirmation
+## Scientific interpretation
 
-- ActinoScope is a **research software workspace**. Predicted genes, annotation functions, biosynthetic gene clusters (BGCs), enzyme classifications and natural-product connections are **hypotheses** informed by algorithms and databases. A prediction is not proof of gene expression, biological activity, actual metabolite production, molecular structure or discovery of a novel compound.
-- Absence of a BGC prediction **does not establish absence** of a biosynthetic pathway. Genome assembly quality, databases, software version and thresholds influence results.
-- Comparisons across strains or with other tools must use consistent parameters and document differences in tool/database versions.
-- **Not for medical diagnosis, clinical decision-making, pathogen surveillance decisions or other safety-critical applications.** Independent scientific and, where applicable, laboratory validation is required.
+ActinoScope is research software for organizing and reviewing computational evidence. Genome annotations, predicted biosynthetic gene clusters (BGCs), protein/domain matches, enzyme candidates and natural-product associations are hypotheses informed by algorithms and reference resources. They are not proof of gene expression, enzyme activity, pathway function, metabolite production, chemical structure or novelty.
 
-## Validation limitations of the current candidate
+- A predicted BGC does not prove that a metabolite is produced.
+- A similarity match does not prove that the same compound is made.
+- A missing database match does not establish novelty.
+- A missing BGC prediction does not establish absence of a pathway.
+- A QC-only run or dry run is not a completed annotation/BGC analysis.
+- A tool-version probe does not establish database completeness, compatibility or scientific correctness.
 
-- Windows build/installation, local graphical interface, a synthetic FASTA QC-only workflow, and private package integrity have been tested on the development machine.
-- A full **new real-genome annotation and antiSMASH BGC run** has not been accepted end to end; large antiSMASH database directories were found but their completeness and compatibility remain unverified by complete scientific acceptance.
-- Full Windows test suite: **256 passed, 37 failed, 1 skipped**. Some failures concern historical test files and Windows/Linux differences; their release relevance has not all been resolved. Do not treat this as an all-green test report.
-- The package has **not** passed a clean-PC installation acceptance test or independent validation on other hardware.
-- The candidate installer explicitly reports `PUBLIC_RELEASE_READY=NO` and is not approved for public use as a general-availability scientific distribution.
+ActinoScope is not for clinical diagnosis, treatment selection, clinical decision-making or safety-critical use. Independent scientific review and, where appropriate, experimental validation are required.
 
-## Hardware and storage risks
+## Current automated verification
 
-- Extensive annotations and BGC prediction can require substantial physical memory and **many gigabytes** of reference databases. For planning, 16+ GB RAM is recommended for many full-genome workflows; some analyses may need more.
-- Analysis may slow dramatically, fail, use swap, fill disks, or leave partial outputs if insufficient resources are available.
-- Keep ample free storage **beyond** the private installer's initial 750 MiB local-installation check. That check is not an estimate of scientific database size.
-- Record failures and partial outputs instead of interpreting incomplete analysis as a completed result.
+The latest portable regression workflow for the current source candidate completed successfully:
+
+| Job | Result |
+| --- | --- |
+| Windows portable unit and mocked-tool integration tests | 357 passed, 17 skipped |
+| Ubuntu portable unit and mocked-tool integration tests | 363 passed, 11 skipped |
+| Raw-pipeline integration tests | 15 passed |
+
+The skipped tests remain skips. They include historical installer tests whose versioned artifacts are not present in the current source snapshot, WSL-helper tests unavailable in the filtered/native Windows context, and operating-system-specific tests. Mocked WSL tests do not prove real WSL acceptance.
+
+A Windows distribution workflow separately builds the offline application wheelhouse, checks installed imports and local GUI health, validates installer scripts, compiles the launcher, creates checksum/provenance files, and exercises installation/start/uninstallation on a clean GitHub-hosted Windows runner. This is packaging evidence, not scientific validation or proof of installation on every independent computer.
+
+## Outstanding acceptance gates
+
+- Installation and launch on an independent user's physical Windows computer.
+- Real WSL execution with the user's configured scientific tools.
+- Verification of the actual reference databases and their compatibility.
+- A complete new-genome annotation-to-BGC run on suitable hardware, with output and scientific review.
+- Acceptance of optional specialist integrations individually.
+- Final security, dependency, copyright-holder and distribution-license approval.
+
+Do not describe the current candidate as a fully validated general-release scientific product.
+
+## Hardware and storage
+
+Genome annotation, BGC prediction and reference comparisons can require substantial memory, CPU time and many gigabytes of storage. 16 GB RAM is a planning baseline for many genome-scale workflows, not a guarantee. Actual needs depend on the genome, selected tools, parameters, database versions and available resources.
+
+Insufficient resources can cause long runtimes, swapping, failed jobs, incomplete output or full disks. Preserve logs and partial-run status; do not interpret incomplete output as a successful analysis.
 
 ## Installation, privacy and security
 
-- Download only approved versioned artifacts from the [official Releases page](https://github.com/imy096/ActinoScope/releases) **once an actual release exists**. The GitHub-generated `Source code (zip)` download is not a Windows application installer.
-- Check the **exact downloaded artifact's** SHA-256 against the maintainer-published checksum. Never substitute a Python-wheel checksum for the ZIP checksum.
-- The user interface starts as a **local web application**, normally on `127.0.0.1`. **Do not publish the local port on the internet** or expose it through public networking/tunnelling.
-- Treat genomic sequences, local project metadata and results as potentially sensitive. Do not upload confidential data to public issues, screenshots, third-party services or shared cloud folders without permission.
-- Keep backups of valuable outputs. Installation, updates and failed scientific jobs may create files or leave partial states; examine output manifests and run statuses.
-- A local UI does **not** prove all third-party scientific tools operate without internet access. Verify each tool's network and data-handling behavior separately.
-- No public code-signing certificate or official installer signature is claimed for the current private candidate.
+- No approved public installer is available yet. Use only an official, versioned release when one is published.
+- Verify the exact downloaded ZIP's SHA-256 checksum against the checksum published for that release.
+- The local UI is intended to bind to 127.0.0.1. Do not expose its port to the internet or public networks.
+- Project inputs and outputs are stored locally in the configured workspace by default; they are not automatically synchronized to GitHub.
+- Treat unpublished genomes and research results as potentially confidential.
+- Check the network and data-handling behaviour of external tools independently.
+- Keep backups of important projects. A checksum manifest is not a backup.
 
-## Third-party software and licensing
+## Third-party tools, databases and licensing
 
-- Windows ZIP dependencies are **not** the same as the Linux scientific stack. WSL Ubuntu, Bakta, antiSMASH, GECCO and their databases must be configured separately according to the chosen workflow.
-- External scientific software and reference data have independent licenses, citation requirements and redistribution constraints. Not all tools/databases can be bundled or redistributed by ActinoScope.
-- The ActinoScope developer is **Imene Maallem**; FLORET Center for Advanced Genomics and Bioinformatics Research, Nigeria is the stated **research affiliation**. Affiliation alone does not establish ownership or endorsement.
-- An ActinoScope distribution license has **not** yet been published. Do not assume public availability of documentation grants permission to redistribute the software, copy the source or commercialize it.
+The Windows package does not bundle WSL2/Ubuntu, scientific command-line tools or their reference databases. These components and data have separate licenses, access terms, security requirements and citation obligations. Their presence in the interface does not mean ActinoScope may redistribute them.
 
-## Reporting research with ActinoScope
+The public repository's current license terms and the proposed license draft must be read according to their stated status. A draft is not an effective license. The source-available non-commercial model is not an OSI-approved open-source license, and the applicable release terms must be finalized before a public software distribution.
 
-For a scientifically interpretable result, retain:
+## Reporting research
 
-- Genome accession, version and assembly-quality notes.
-- ActinoScope version / build identifier.
-- Command-line tool versions, enabled modules, configurations and thresholds.
-- Database identity, version and date.
-- Run manifests, warnings, errors, file hashes and output paths.
-- Independent controls or comparator analyses, where relevant.
+Retain:
+- Genome accession, assembly version and quality notes.
+- ActinoScope version and build identifier.
+- Selected modules, command lines, parameters and thresholds.
+- External tool versions and reference database releases.
+- Run manifests, logs, warnings, errors and output checksums.
+- Independent controls or validation evidence, where relevant.
 
-**Beta testing is not scientific certification.** Report observed results and failures transparently. Consult [release readiness](RELEASE_READINESS.md) for the actual verification evidence and [support](../SUPPORT.md) for safe bug reports.
+Beta testing and successful software checks are not scientific certification.
