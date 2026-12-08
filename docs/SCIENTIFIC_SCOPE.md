@@ -16,7 +16,7 @@ The presence of a module in the interface or source does not mean it has passed 
 
 ## Latest automated software verification
 
-The latest portable regression workflow [48187214574](https://github.com/imy096/ActinoScope-Source/actions/runs/48187214574) completed successfully:
+The latest portable regression workflow private CI run 48187214574 completed successfully:
 
 - Windows portable tests: **357 passed, 17 skipped**.
 - Ubuntu portable tests: **363 passed, 11 skipped**.
