@@ -1,23 +1,24 @@
 # ActinoScope changelog
 
-## Beta 1 — `0.6.0.dev23` (private candidate; not publicly released)
+## Beta 1 — 0.6.0.dev23 (internal Windows RC2 candidate; not publicly released)
 
-- Built an isolated Windows local application test kit with a C# launcher, ActinoScope application wheel and offline Python dependency wheels.
-- Integrated the Botanical Motion RC7.7-based interface with subsequent Beta 1 startup, header and loading refinements.
-- Corrected Windows running-process detection/job management and passed its targeted regression checks.
-- Verified installed Python imports, UI startup, ZIP integrity, all 37 wheels and current UI source/wheel correspondence.
-- Tested a synthetic FASTA QC-only workflow and project dry-run behavior.
-- Recorded results of the complete Windows test suite: **256 passed, 37 failed, 1 skipped**.
-- Confirmed WSL tool presence and large antiSMASH database folders; full real-genome scientific workflow acceptance remains outstanding.
-- Maintained source history and UI provenance in the private repository.
+- Added a Windows internal distribution candidate with an isolated Python 3.11 runtime, offline Python/UI wheelhouse, desktop/start-menu launcher and explicit-confirmation uninstaller.
+- Added SHA-256 verification for the packaged files, archive-relative checksums, ZIP checksum sidecar and BUILD_INFO.json build provenance.
+- Corrected the Streamlit 1.68 collapsed-sidebar control so the left navigation can be opened and closed while preserving the page header.
+- Updated launcher behavior so an already-running local Streamlit service can still be opened in the local browser.
+- Kept the default project workspace under the user's home directory, outside the removable application installation folder.
+- Added a Windows distribution workflow that builds the package, checks offline imports and local GUI health, validates installer scripts, compiles the launcher, and exercises clean-runner install/start/uninstall with project-data preservation checks.
+- The current portable regression workflow passed: Windows 357 passed / 17 skipped; Ubuntu 363 passed / 11 skipped; raw-pipeline integration 15 passed.
+- The current Windows Internal RC2 packaging workflow passed on its recorded source commit and generated a checksum-verified internal candidate archive.
 
-### Pending before general availability
+### Still pending before public distribution
 
-- Classify and resolve release-critical failures.
-- Accept a real bacterial genome through the claimed full workflow with suitable hardware.
-- Validate scientific reference databases and external integrations sufficiently for the documented workflow.
-- Test a clean Windows installation.
-- Finalize licensing, third-party dependency notices and public release checksums.
-- Create an actual GitHub Release; no public installer or DOI is claimed at this stage.
+- Independent installation on a separate user's physical Windows computer.
+- Real WSL execution and scientific tool/database compatibility acceptance.
+- Complete new-genome annotation-to-BGC end-to-end scientific acceptance.
+- Acceptance of optional integrations and remaining skipped-test disposition.
+- Actual copyright-holder, contributor, institutional and third-party rights review.
+- Effective distribution license, journal compatibility guidance and final security/distribution review.
+- Approval and publication of an official GitHub Release.
 
-See [Beta 1 release-readiness record](docs/RELEASE_READINESS.md) and [draft notes](docs/BETA1_RELEASE_NOTES_DRAFT.md).
+The internal RC2 archive is not a public download and must not be redistributed. See [release readiness](docs/RELEASE_READINESS.md).
