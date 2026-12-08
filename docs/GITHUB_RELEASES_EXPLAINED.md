@@ -19,7 +19,7 @@
 
 ## Is ActinoScope already downloadable through Releases?
 
-**No public installer has been approved or published as part of this Beta 1 preparation.** A private local candidate exists on the developer's Windows machine. Merely updating the README or release-note draft does not attach that archive or create a public Release.
+**No public installer has been approved or published.** A Windows Internal RC2 artifact has been built and tested in the private development repository's GitHub Actions, but it remains private and is not authorized for public redistribution. Merely updating the README or release-note draft does not attach that archive or create a public Release.
 
 ## What must the maintainer do to publish a real release?
 
@@ -33,7 +33,7 @@ When a scientifically and legally appropriate distribution artifact has been pre
 6. Mark it **Pre-release** when releasing an experimental beta whose limits are clearly disclosed. Do not mark a beta as fully validated or stable unless that claim is justified.
 7. Verify the newly published download link, archive checksum and clean installation procedure on the intended target platform.
 
-**Publishing a Release is a distribution action**, not just a documentation edit. Do not upload the verified **private-test ZIP unchanged** as a general public release when its installer expressly prints `PUBLIC_RELEASE_READY=NO` and essential scientific acceptance remains outstanding.
+**Publishing a Release is a distribution action**, not just a documentation edit. Do not upload the verified **internal RC2 ZIP unchanged** as a general public release while independent-computer, real WSL/database, complete scientific, copyright and licensing acceptance remain outstanding.
 
 ## Can a researcher evaluate ActinoScope today?
 
