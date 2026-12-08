@@ -8,7 +8,7 @@
 - Updated launcher behavior so an already-running local Streamlit service can still be opened in the local browser.
 - Kept the default project workspace under the user's home directory, outside the removable application installation folder.
 - Added a Windows distribution workflow that builds the package, checks offline imports and local GUI health, validates installer scripts, compiles the launcher, and exercises clean-runner install/start/uninstall with project-data preservation checks.
-- The current portable regression workflow passed: Windows 357 passed / 17 skipped; Ubuntu 363 passed / 11 skipped; raw-pipeline integration 15 passed.
+- The current portable regression workflow [48187214574](https://github.com/imy096/ActinoScope-Source/actions/runs/48187214574) passed: Windows 357 passed / 17 skipped; Ubuntu 363 passed / 11 skipped; raw-pipeline integration 15 passed.
 - The current Windows Internal RC2 packaging workflow passed on its recorded source commit and generated a checksum-verified internal candidate archive.
 
 ### Still pending before public distribution
