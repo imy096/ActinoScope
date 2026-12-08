@@ -4,47 +4,52 @@
 
 **From bacterial genomes to enzymes and natural products**
 
-ActinoScope is a **local-first research workspace** for organizing bacterial genome analyses, validating sequence inputs, exploring biosynthetic gene cluster (BGC) and enzyme-related evidence, and reviewing reproducible computational outputs. Its Windows launcher starts a local Python/Streamlit interface; scientific analyses depend on separately configured command-line tools, reference databases, and suitable hardware.
+ActinoScope is a **local-first research workspace** for organizing bacterial genome analyses, validating sequence inputs, exploring biosynthetic gene cluster (BGC) and enzyme-related evidence, comparing prepared strain datasets, and reviewing reproducible computational outputs. Its Windows launcher starts a local Python/Streamlit interface; scientific analyses depend on separately configured command-line tools, reference databases and suitable hardware.
 
-> **Status — Beta 1 private test candidate, version `0.6.0.dev23`. No public installer or general-availability release has been published.** This public repository hosts documentation and release information; development source is kept in a separate private repository.
+> **Status — Beta 1, version 0.6.0.dev23.** A Windows Internal RC2 candidate has passed its current GitHub-hosted packaging workflow, and the latest portable regression workflow passed. The candidate remains private. **No approved public installer or general-availability release has been published.**
 
-## Current evidence
+The public ActinoScope repository hosts documentation and release information. The development source remains in a separate private repository.
 
-- Windows launcher, local graphical startup, isolated install and a corrected Windows job/process probe passed development-machine tests.
-- A 37-wheel offline Python package passed ZIP integrity and individual wheel checksum verification.
-- Three current user-interface source files matched the application wheel byte-for-byte.
-- A synthetic, small-genome **QC-only** execution and a scientific dry run passed.
-- The broader test suite reported **256 passed, 37 failed, 1 skipped**. The failures include historical UI/installer expectations and Windows/WSL portability, and remain to be classified or resolved.
-- WSL tool versions and large antiSMASH database component directories were detected, but **a complete fresh-genome Bakta-to-antiSMASH run has not passed scientific acceptance**, and database readiness has not been established by complete tool preflight.
-- Installation on a second clean Windows computer is still unverified.
+## Current automated evidence
 
-These results demonstrate partial functional readiness, **not** general scientific validity, support for every optional tool, or release approval.
+The latest portable regression workflow completed successfully:
+
+| Job | Result |
+| --- | --- |
+| Windows portable tests | 357 passed, 17 skipped |
+| Ubuntu portable tests | 363 passed, 11 skipped |
+| Raw-pipeline integration | 15 passed |
+
+The skipped tests remain skips. They include historical installer tests whose archived artifacts are not in the current source snapshot, WSL-helper tests that are unavailable in the filtered/native Windows context, and operating-system-specific tests. Mocked WSL tests do not prove real WSL/database acceptance.
+
+The Windows Internal RC2 packaging workflow also passed for its recorded source commit. It built and installed the offline wheelhouse, checked the local GUI on loopback, validated installer scripts, compiled the launcher, generated a 43-file SHA-256 manifest, and passed clean GitHub-hosted Windows runner install/start/uninstall checks with research-data preservation sentinels.
+
+These results demonstrate successful automated software and packaging checks. They do **not** establish installation on every independent computer, real WSL/database compatibility, complete new-genome scientific execution, experimental validation, or release approval.
 
 ## For researchers: start here
 
-- **[How to get, install, and use ActinoScope](docs/HOW_USERS_CAN_USE_ACTINOSCOPE.md)** — current availability, private-test setup, first analysis, and troubleshooting.
-- **[Important warnings and scientific limitations](docs/IMPORTANT_WARNINGS.md)** — accuracy, privacy, hardware, licensing, and research interpretation.
-- **[What are GitHub Releases?](docs/GITHUB_RELEASES_EXPLAINED.md)** — exactly how a future software download will work and why “Source code (zip)” is not an installer.
+- **[Comprehensive researcher user guide](docs/HOW_USERS_CAN_USE_ACTINOSCOPE.md)** — what the tool does, the interface, raw/prepared inputs, module choices, project workflow, specialist tools, outputs, troubleshooting and interpretation.
+- **[Quick start](docs/QUICKSTART.md)** — concise workflow overview.
+- **[Windows requirements and availability](docs/INSTALL_WINDOWS.md)** — prerequisites and current download status.
+- **[Important warnings and scientific limitations](docs/IMPORTANT_WARNINGS.md)** — accuracy, privacy, hardware, validation and responsible use.
+- **[Scientific scope](docs/SCIENTIFIC_SCOPE.md)** — checked capabilities and outstanding scientific acceptance.
+- **[Release readiness](docs/RELEASE_READINESS.md)** — exact CI evidence and remaining release gates.
+- **[Dependencies and licensing](docs/DEPENDENCIES_AND_LICENSING.md)** — external tools, databases and distribution restrictions.
 
-## Additional documentation
-
-- [Windows installation requirements and private-test procedure](docs/INSTALL_WINDOWS.md)
-- [Quick start and checked workflows](docs/QUICKSTART.md)
-- [Scientific scope, evidence, and limitations](docs/SCIENTIFIC_SCOPE.md)
-- [Beta 1 release-readiness checklist](docs/RELEASE_READINESS.md)
-- [Beta 1 release-note draft](docs/BETA1_RELEASE_NOTES_DRAFT.md)
-- [Software dependencies and licensing considerations](docs/DEPENDENCIES_AND_LICENSING.md)
-- [Citation status](docs/CITATION.md)
-- [Security](SECURITY.md) · [Support](SUPPORT.md) · [Changelog](CHANGELOG.md)
+Also see [Security](SECURITY.md), [Support](SUPPORT.md), [Changelog](CHANGELOG.md) and [Citation information](CITATION.cff).
 
 ## Download and release policy
 
-**There is no approved public installer to download here yet.** Do not download or redistribute development binaries from unofficial sources. A public release requires a distributable installer or test-kit archive, accurately documented prerequisites, a third-party license review, release-critical acceptance evidence, and published checksums. The GitHub *Releases* section will be updated only when a release has actually been created.
-
-The developer is **Imene Maallem**. The stated research affiliation is **FLORET Center for Advanced Genomics and Bioinformatics Research, Nigeria**; affiliation alone does not imply institutional ownership or endorsement.
+**There is no approved public installer to download here yet.** The internal RC2 archive is not a public download and must not be redistributed. Do not treat the GitHub-generated “Source code (zip)” or “Source code (tar.gz)” links as Windows installers. The [Releases page](https://github.com/imy096/ActinoScope/releases) will be updated when an approved, versioned software release is actually published with its installation guide and exact SHA-256 checksum.
 
 ## Research integrity
 
-Genome annotations, predicted BGCs, enzyme assignments, and natural-product hypotheses are **computational outputs**, not demonstrated biochemical activities or experimentally confirmed compounds. Researchers must report the input assembly, software versions, tool options, reference databases, and evidence limitations. ActinoScope is **not for clinical or diagnostic use**.
+Genome annotations, BGC predictions, enzyme assignments and natural-product hypotheses are **computational evidence**, not demonstrated biochemical activities or experimentally confirmed compounds. Researchers should report the input assembly, software versions, selected tools, parameters, reference databases and evidence limitations. ActinoScope is **not for clinical or diagnostic use**.
 
-**License approach:** The developer has selected a proprietary, free-for-non-commercial-research licensing policy. See the [ActinoScope Research Use License](ACTINOSCOPE_RESEARCH_USE_LICENSE.md). These terms apply only to software packages explicitly distributed under that license. The existing Beta 1 private-test archive has not yet been verified to include the license, and no public installer is published. The development source repository remains private; distribution of Python wheels can nevertheless expose readable Python source.
+## Licensing and ownership status
+
+The default branch currently contains a proprietary research-use license document for software packages explicitly designated as distributed under those terms. A proposed v1.1 source-available non-commercial research and education license is under a separate **draft pull request** and is not yet effective. The proposed non-commercial restriction means it must not be described as OSI-approved open source. The final rights holder, contributor permissions, institutional/contractual position, third-party licenses and journal compatibility require resolution before a public software distribution.
+
+The developer is **Imene Maallem**. The stated research affiliation is **FLORET Center for Advanced Genomics and Bioinformatics Research, Nigeria**; affiliation alone does not establish institutional ownership, sponsorship or endorsement.
+
+No DOI, code-signing certificate, public installer or general scientific validation is claimed at this stage.
