@@ -312,7 +312,7 @@ For a support request, include the application version, Windows/WSL versions, ha
 
 When an approved version is available, cite the exact ActinoScope version used and identify the input genome assembly, selected modules, software versions, reference database releases, parameters and relevant run identifiers. Cite the actual upstream scientific tools and databases used in the analysis.
 
-No DOI or peer-reviewed software validation is claimed unless an official record is published. See the [citation information](CITATION.cff) and [scientific scope](SCIENTIFIC_SCOPE.md).
+No DOI or peer-reviewed software validation is claimed unless an official record is published. See the [citation information](../CITATION.cff) and the [citation guide](CITATION.md) and [scientific scope](SCIENTIFIC_SCOPE.md).
 
 ## 13. Current validation status
 
