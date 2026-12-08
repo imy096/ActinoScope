@@ -31,7 +31,7 @@ Skipped tests are not passes. They include historical installer tests whose matc
 
 ### Windows distribution candidate
 
-Windows distribution workflow [48184861975](https://github.com/imy096/ActinoScope-Source/actions/runs/48184861975) completed successfully on source commit:
+Private Windows distribution workflow run 48184861975 completed successfully on source commit:
 
 14c21031f120650caf63778d68b0e16b25c5d055
 
