@@ -1,42 +1,44 @@
-# ActinoScope Beta 1 — Windows installation and prerequisites
+# ActinoScope — Windows installation and prerequisites
 
-**Version:** `0.6.0.dev23`  
-**Status:** Documentation for the **verified private test candidate**. No installer is available publicly yet.
+**Application line:** Beta 1, version 0.6.0.dev23  
+**Distribution state:** The current Windows Internal RC2 is a private test candidate. No approved public installer or general-availability release is available from this repository.
 
-## Requirements
+## Download status
 
-- 64-bit Windows.
-- **64-bit Python 3.11**, accessible as `py -3.11` or `python`, to run the current private installation kit.
-- Free disk space for the isolated Python runtime, application, and any separately installed scientific environments. The candidate installer checks for at least **750 MiB free** at the installation location; scientific databases need much more space.
-- For scientific annotation or BGC analysis, **WSL2 with Ubuntu** plus independently configured scientific executables and databases, as relevant (for example, Bakta, antiSMASH, GECCO).
-- **16 GB or more RAM is recommended** when attempting whole-genome annotation/BGC analysis; actual resource requirements depend on genome, selected algorithms, tools and databases. The low-memory development PC is **not** a basis for claiming full-genome performance.
+Do not download or redistribute the private RC2 artifact. Do not use an old draft/pre-release package as though it were the current candidate. The GitHub-generated “Source code (zip)” and “Source code (tar.gz)” links are repository snapshots, not Windows installers.
 
-The offline Python wheels do **not** contain scientific Linux programs or their reference databases.
+When an approved release is published, obtain the explicitly named Windows installation archive from the official [Releases page](https://github.com/imy096/ActinoScope/releases). Follow the installation guide shipped with that exact release and verify the SHA-256 checksum for the downloaded ZIP. Do not substitute an application-wheel checksum or an artifact-store digest for the ZIP checksum.
 
-## Exact procedure for the current private candidate
+## Intended system requirements
 
-Only use a complete test kit supplied directly by the maintainer. Keep all extracted files in a single folder. The currently verified archive is identified privately as `ActinoScope_Beta1_WinFix_Private_TestKit.zip`; it is **not** a public downloadable release.
+- 64-bit Windows 10 or Windows 11.
+- A writable user account and sufficient free storage.
+- An isolated Python 3.11 runtime is used by the current Windows candidate. The internal installer can bootstrap the official Python runtime if needed; exact prerequisites will be stated in the approved release notes.
+- WSL2 with an Ubuntu distribution for supported Linux-based scientific tools.
+- Separate installations of the tools and reference databases required by the selected analysis modules.
+- Adequate RAM and disk space. 16 GB RAM is a planning baseline for many genome-scale workflows, not a guarantee that every analysis will complete.
 
-1. Verify that the archive came from the maintainer and that the maintainer-provided SHA-256 checksum matches. Extract the complete archive.
-2. Install 64-bit Python 3.11, if needed.
-3. Close any previous ActinoScope instance that might use the local web port.
-4. In the extracted folder, run **`INSTALL_PRIVATE_TEST.bat`** as your usual Windows user (not the obsolete filename `INSTALL_ACTINOSCOPE_BETA1.bat`).
-5. Look for `ISOLATED_IMPORTS=PASS`, `LATEST_UI_INSTALLED=YES` and `CANDIDATE_INSTALL=PASS`.
-6. The candidate targets `%LOCALAPPDATA%\Programs\ActinoScope-Beta1-Candidate\ActinoScope.exe`. The script deliberately refuses to overwrite an existing installation at that location.
-7. Launch `ActinoScope.exe` and use the local interface. A browser may connect to `http://127.0.0.1:8501` if that port is available. It must remain a local-only service.
-8. Configure WSL, the individual scientific tools, database paths, and any optional modules for the destination computer. These are **not installed by the candidate kit**.
+## External scientific dependencies
 
-**Installation warning:** The private script's `PUBLIC_RELEASE_READY=NO` status is intentional. Do not remove or disregard this warning to market the build as a validated public release.
+The Windows application package does not include WSL2/Ubuntu, Bakta, antiSMASH, GECCO, BLAST+, HMMER/Pfam, MMseqs2, MAFFT, IQ-TREE2, BiG-SCAPE or their large reference databases.
 
-## Verification scope and known limitations
+Users must install and configure the components needed for their selected workflow and follow each upstream project's license, database-access and citation requirements. Executable detection alone does not prove that a reference database is complete or compatible.
 
-The candidate built and installed successfully on the development machine, and its launcher/interface were checked. The 37 Python wheels passed integrity checks. The Windows process manager check passed. However:
+## Local operation and data
 
-- A **clean second Windows PC** has not yet passed installation acceptance.
-- Full new-genome scientific execution and database prerequisite validation are incomplete.
-- The full pytest suite reported **37 failures** out of 294 outcomes; release-critical defects and historical tests still need triage.
-- Optional scientific tools and databases may be large, memory-intensive, or separately licensed.
+ActinoScope starts a local Streamlit interface in the browser. The intended address is 127.0.0.1, normally on port 8501. Do not expose that port to the internet, public networks or unauthenticated tunnels.
 
-## Security and support
+The default workspace is the “ActinoScope Projects” folder inside the Windows user's home directory. Confirm the actual workspace path shown in the application. Back up valuable research projects independently.
 
-Keep the local browser bound to loopback, do not expose the Streamlit port to the internet, and avoid confidential genome input on shared machines without appropriate controls. Check [security guidance](../SECURITY.md) and [release readiness](RELEASE_READINESS.md). Neither a private repository nor a compiled launcher guarantees that the installed Python code cannot be inspected.
+## Acceptance limitations
+
+The current development process has passing automated Windows and Ubuntu regression jobs, raw-pipeline integration tests and a Windows packaging workflow that checks installation, local GUI startup, archive integrity and uninstallation on a clean GitHub-hosted Windows runner.
+
+These tests do not replace:
+- Installation on an independent user's physical computer.
+- Real WSL execution with the user's scientific tools.
+- Reference-database completeness and compatibility checks.
+- A complete new-genome annotation-to-BGC scientific run on suitable hardware.
+- Final software ownership, licensing, dependency and distribution approval.
+
+See [release readiness](RELEASE_READINESS.md) before relying on the software for research.
