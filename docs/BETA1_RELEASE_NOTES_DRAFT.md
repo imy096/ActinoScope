@@ -1,5 +1,7 @@
 # DRAFT — ActinoScope Beta 1 release notes
 
+> **SUPERSEDED — do not publish this draft.** This document describes the 23 November 2026 private test kit and its old 37-wheel installer. It is not the 8 December Windows Internal RC2 candidate. Current CI evidence, installation status, limitations and public-release gates are recorded in [Release readiness](RELEASE_READINESS.md), [Windows requirements](INSTALL_WINDOWS.md) and the [researcher guide](HOW_USERS_CAN_USE_ACTINOSCOPE.md). No public installer is approved.
+
 **Version:** `0.6.0.dev23`  
 **Release status:** PRIVATE TEST CANDIDATE — **NOT YET PUBLISHED**  
 **Intended release repository:** https://github.com/imy096/ActinoScope
