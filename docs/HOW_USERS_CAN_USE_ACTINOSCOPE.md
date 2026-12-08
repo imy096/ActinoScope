@@ -316,7 +316,7 @@ No DOI or peer-reviewed software validation is claimed unless an official record
 
 ## 13. Current validation status
 
-The latest private development work includes passing automated Windows and Ubuntu portable regression jobs [48187214574](https://github.com/imy096/ActinoScope-Source/actions/runs/48187214574), raw-pipeline integration tests, and a Windows packaging workflow that exercises installation, local GUI startup, checksums and uninstallation on a clean GitHub-hosted Windows runner.
+The latest private development work includes passing automated Windows and Ubuntu portable regression jobs private CI run 48187214574, raw-pipeline integration tests, and a Windows packaging workflow that exercises installation, local GUI startup, checksums and uninstallation on a clean GitHub-hosted Windows runner.
 
 These checks are useful but have limits. They do not replace installation on an independent user's computer, real WSL execution, scientific database compatibility checks or a complete new-genome end-to-end analysis on suitable hardware. Optional integrations also have different acceptance states.
 
