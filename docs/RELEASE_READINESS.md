@@ -19,7 +19,7 @@ This record distinguishes automated software/packaging checks from scientific, p
 
 ### Portable regression workflow
 
-Workflow [48181999952](https://github.com/imy096/ActinoScope-Source/actions/runs/48181999952) completed successfully:
+Workflow [48187214574](https://github.com/imy096/ActinoScope-Source/actions/runs/48187214574) completed successfully on the current private finalization head (cc8ffca06f6775f8ced4d3fca63cd2c70bdb42d1):
 
 | Job | Result |
 | --- | --- |
