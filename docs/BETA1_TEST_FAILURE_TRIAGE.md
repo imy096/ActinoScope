@@ -1,4 +1,6 @@
-# ActinoScope Beta 1 — broad-suite failure triage (provisional)
+# ActinoScope Beta 1 — broad-suite failure triage (historical snapshot)
+
+> **Historical record, 23 November 2026.** The 256 passed / 37 failed / 1 skipped figures below describe an earlier broad-suite run and must not be presented as the current CI result. The current filtered regression workflow [48187214574](https://github.com/imy096/ActinoScope-Source/actions/runs/48187214574) reports Windows 357 passed / 17 skipped, Ubuntu 363 passed / 11 skipped and raw-pipeline integration 15 passed. The test selection differs: historical installer/WSL checks remain skipped in the current run, so this newer result does **not** prove that every historical failure was fixed. See [current release readiness](RELEASE_READINESS.md).
 
 **Reference run:** Windows, Python 3.11, `pytest -q -rs`, 23 November 2026  
 **Reported outcome:** **256 passed, 37 failed, 1 skipped** (294 total)  
